@@ -1,1 +1,2 @@
-Welcome to the public_notes wiki!
+- [[Maven Commands|Maven-Commands]]
+- [[Chrome Remote Debugging with VS Code|chrome-remote-debug]]
